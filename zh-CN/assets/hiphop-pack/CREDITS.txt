@@ -1,0 +1,19 @@
+﻿SLOOP 嘻哈采样包 - 供用户采样槽 USR1..USR3 使用的免费音色
+由 tools/gen_hiphop_pack.py 对下列素材重新调音、剪辑并用“dusty”效果链处理而成。
+
+  E.PIANO   Greg Sullivan（http://www.sullivang.net/）录制的 Wurlitzer EP200 电钢琴采样，
+            由 kinwie 制作键位映射，见 https://github.com/sfzinstruments/GregSullivan.E-Pianos
+            采用知识共享署名 3.0 许可（CC BY 3.0）。署名 Greg Sullivan。
+  BASS      VSCO-2 社区版（Versilian Studios），低音提琴独奏拨弦。CC0 1.0。
+  HORNS     VSCO-2 社区版，小号与次中音长号断奏。CC0 1.0。
+  STRINGS   VSCO-2 社区版，小提琴组与中提琴组跳弓。CC0 1.0。
+            https://github.com/sgossner/VSCO-2-CE
+  VIBES     VCSL（Versilian 社区采样库），硬槌演奏的颤音琴。CC0 1.0。
+  UPRIGHT   VCSL，立式钢琴（Knight）。CC0 1.0。  https://github.com/sgossner/VCSL
+  SCRATCH   Sonic Pi 采样集，CC0 1.0（freesound.org），包括 vinyl_scratch（hello_flowers）、
+            vinyl_backspin（il112）、vinyl_rewind（TasmanianPower）、perc_snap（SoundCollectah）。
+            https://github.com/sonic-pi-net/sonic-pi/tree/main/etc/samples
+
+CC0 音色不附加条件。分享 E.PIANO 采样本身时，请保留 Greg Sullivan 的
+署名。用其中任何采样创作的音乐都归你所有。
+这里没有任何声音取自商业唱片。

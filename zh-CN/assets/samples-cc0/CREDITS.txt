@@ -1,0 +1,17 @@
+﻿SAMPLE 引擎内置音色组使用的采样。全部采用 CC0 1.0（公有领域）。
+
+PIANO  VCSL（Versilian 社区采样库），三角钢琴（Steinway B），持续音，近距离拾音
+       （直到 2.1 版，钢琴用的是 VCSL 的立式钢琴 Knight，名为 DUSTY，现已从源码树移除）
+VIBES  VCSL，颤音琴（硬槌）                             https://github.com/sgossner/VCSL
+BASS   VSCO-2 社区版，低音提琴独奏拨弦
+HORNS  VSCO-2 社区版，小号 + 次中音长号断奏
+STRGS  VSCO-2 社区版，小提琴组 + 中提琴组跳弓
+FLUTE  VSCO-2 社区版，长笛（带颤音的持续音，susvib）    https://github.com/sgossner/VSCO-2-CE
+SCRCH  Sonic Pi 采样集（freesound.org 的 CC0 录音），包括 vinyl_scratch（hello_flowers）、
+       vinyl_backspin（il112）、vinyl_rewind（TasmanianPower）
+       https://github.com/sonic-pi-net/sonic-pi/tree/main/etc/samples
+KIT    VCSL，GM 映射中的原声鼓组（底鼓、军鼓、横置鼓棒边击、拍手、踩镲、嗵鼓、
+       吊镲、牛铃）以及手持或徒手演奏的打击乐（铃鼓、沙锤、康加鼓、响棒、木鱼）
+
+感谢 Versilian Studios / Sam Gossner 和 Sonic Pi 项目。
+由 tools/gen_builtin_hiphop.py 重新调音、剪辑和染色（使用 gen_hiphop_pack.py 的效果链）。
